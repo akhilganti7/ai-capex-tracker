@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:22:32+00:00",
+ "generated_at": "2026-12-10T01:29:35+00:00",
  "passed": 119,
  "failed": 1,
  "checks": [
@@ -1088,9 +1088,9 @@
    "ticker": "NVDA",
    "check": "completeness",
    "ok": false,
-   "quarters": 23,
+   "quarters": 24,
    "first": "2019Q3",
-   "last": "2026Q2",
+   "last": "2026Q3",
    "duplicate_periods": [],
    "gaps": [
     "2019-10-27 -> 2020-01-27",

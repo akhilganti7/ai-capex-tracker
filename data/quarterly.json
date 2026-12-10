@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:22:32+00:00",
+ "generated_at": "2026-12-10T01:29:35+00:00",
  "units": "USD",
  "companies": {
   "MSFT": {
@@ -6431,23 +6431,23 @@
       "revenue": {
        "method": "direct",
        "form": "10-Q",
-       "filed": "2025-11-19",
+       "filed": "2026-12-09",
        "tag": "Revenues",
-       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/"
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
       },
       "operating_cash_flow": {
        "method": "derived",
        "form": "10-Q",
-       "filed": "2025-11-19",
+       "filed": "2026-12-09",
        "tag": "NetCashProvidedByUsedInOperatingActivities",
-       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/"
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
       },
       "capex": {
        "method": "derived",
        "form": "10-Q",
-       "filed": "2025-11-19",
+       "filed": "2026-12-09",
        "tag": "PaymentsToAcquireProductiveAssets",
-       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/"
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
       }
      },
      "revenue": 57006000000.0,
@@ -6562,6 +6562,41 @@
      "free_cash_flow": 21400000000.0,
      "reinvestment_rate": 0.11118494829090003,
      "capex_to_revenue": 0.027821369555502438
+    },
+    {
+     "period": "2026Q3",
+     "start": "2026-07-27",
+     "end": "2026-10-25",
+     "sources": {
+      "revenue": {
+       "method": "direct",
+       "form": "10-Q",
+       "filed": "2026-12-09",
+       "tag": "Revenues",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
+      },
+      "operating_cash_flow": {
+       "method": "derived",
+       "form": "10-Q",
+       "filed": "2026-12-09",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
+      },
+      "capex": {
+       "method": "derived",
+       "form": "10-Q",
+       "filed": "2026-12-09",
+       "tag": "PaymentsToAcquireProductiveAssets",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
+      }
+     },
+     "revenue": 115844000000.0,
+     "operating_cash_flow": 48254000000.0,
+     "capex": 4422000000.0,
+     "finance_lease_principal": null,
+     "free_cash_flow": 43832000000.0,
+     "reinvestment_rate": 0.09164007128942678,
+     "capex_to_revenue": 0.03817202444666966
     }
    ]
   }
